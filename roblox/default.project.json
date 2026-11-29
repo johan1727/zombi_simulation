@@ -1,0 +1,82 @@
+{
+  "name": "PandemiaRoblox",
+  "tree": {
+    "$className": "DataModel",
+
+    "ReplicatedStorage": {
+      "Shared": {
+        "$path": "src/shared"
+      }
+    },
+
+    "ServerScriptService": {
+      "Server": {
+        "$path": "src/server"
+      }
+    },
+
+    "ServerStorage": {
+      "RescueRig": {
+        "$path": "src/assets/RescueRig.rbxm"
+      },
+      "StoreInteriors": {
+        "$path": "src/assets/StoreInteriors.rbxm"
+      },
+      "DistrictDetails": {
+        "$path": "src/assets/DistrictDetails.rbxm"
+      },
+      "ModernKit": {
+        "$path": "src/assets/ModernKit.rbxm"
+      }
+    },
+
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "Client": {
+          "$path": "src/client"
+        },
+        "StreetClient": {
+          "$path": "src/street.client.luau"
+        },
+        "StreetPeople": {
+          "$path": "src/street-people.client.luau"
+        }
+      }
+    },
+
+    "Workspace": {},
+    "Lighting": {
+      "$properties": {
+        "Ambient": [
+          0.294,
+          0.357,
+          0.412
+        ],
+        "Brightness": 2,
+        "GlobalShadows": true,
+        "Outlines": false,
+        "ClockTime": 18.2,
+        "OutdoorAmbient": [
+          0.4,
+          0.467,
+          0.506
+        ],
+        "EnvironmentDiffuseScale": 0.45,
+        "EnvironmentSpecularScale": 0.35,
+        "FogColor": [
+          0.455,
+          0.545,
+          0.569
+        ],
+        "FogStart": 520,
+        "FogEnd": 1450,
+        "Technology": "Future"
+      }
+    },
+    "SoundService": {
+      "$properties": {
+        "RespectFilteringEnabled": true
+      }
+    }
+  }
+}
